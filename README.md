@@ -32,10 +32,11 @@ Completed for the **Fixed Income Securities** course (MSc in Finance, **National
 ---
 
 ## Visual Highlights
-[figures/01_jgb_yield_curve_spline.png]
-[figures/02_jgb_excess_returns_regimes.png]
-[figures/03_pca_factor_loadings_full.png]
-[figures/04_pca_factor_loadings_regimes.png]
+<img width="1260" height="600" alt="04_pca_factor_loadings_regimes png" src="https://github.com/user-attachments/assets/d526e3db-f3bb-4976-89f0-9e18f6ff1ee4" />
+<img width="1200" height="640" alt="03_pca_factor_curveloadings_full png" src="https://github.com/user-attachments/assets/6f3dce19-54b4-4516-99cf-da80f9e443c1" />
+<img width="1260" height="800" alt="02_jgb_excess_returns_regimes png" src="https://github.com/user-attachments/assets/01e01edd-e033-454b-93a0-5d7b756ee62f" />
+<img width="1200" height="800" alt="01_jgb_yield_curve_spline png" src="https://github.com/user-attachments/assets/9cdf2024-eeb1-4bcc-8f1c-a7dd21e3d543" />
+
 
 ---
 
